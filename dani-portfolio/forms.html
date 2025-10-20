@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniyal portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Daniyal's portfolio</a>
+            <!-- <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="./forms.html">Forms</a> </li>
+                <li><a href="./table.html">Time Table</a></li>
+                <li><a href="./blogs.html">Blog</a></li>
+            </ul>
+            <button>menu</button> -->
+        </nav>
+    </header>
+    <main>
+        <section id="forms">
+            <h1>Forms</h1>
+            
+            <form onsubmit="">
+                <label for="name">Name:</label>
+                <input type="text" name="name" placeholder="Enter your name">
+               
+                <label for="rollno">Roll no:</label>
+                <input type="number" name="rollno" placeholder="Enter rollno" >
+               
+                <label for="email">Email:</label>
+                <input type="email" name="email" placeholder="Email">
+
+                <label for="Ph-no">Phone no:</label>
+                <input type="number" name="Ph-no" placeholder="Enter your phone no">
+                
+                <label for="address">Address:</label>
+                <textarea name="address" id="address" placeholder="Enter your address"></textarea>
+                
+                <label for="gender">Gender:</label>
+                <label><input type="radio" name="gender" value="male" required> Male</label>
+                <label><input type="radio" name="gender" value="female" required> Female</label>
+                <label><input type="radio" name="gender" value="other" required> Other</label>
+
+                <label for="city">City:</label>
+                <select name="city" id="">
+                    <option value="">-- Select City --</option>
+                    <option value="karachi">Karachi</option>
+                    <option value="islamabad">Islamabad</option>
+                    <option value="lahore">Lahore</option>
+                  </select>
+
+                <label for="course">Course:</label>
+                <select name="course" id="">
+                    <option value="">-- Select Course --</option>
+                    <option value="bscs">BSCS</option>
+                    <option value="bsse">BSSE</option>
+                    <option value="bscs">BSCS</option>
+                    <option value="bsit">BSIT</option>
+                  </select>
+                  
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+</body>
+</html>

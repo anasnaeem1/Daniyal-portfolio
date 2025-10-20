@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniyal portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Daniyal's portfolio</a>
+            <!-- <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="./forms.html">Forms</a></li>
+                <li><a href="./table.html">Time Table</a></li>
+                <li><a href="./blogs.html">Blog</a></li>
+            </ul>
+            <button>menu</button> -->
+        </nav>
+    </header>
+    <main>
+        <section id="table">
+            <h2>Class Timetable of 8th Standard</h2>
+            <table>
+                <tr>
+                    <th>Days</th>
+                    <th colspan="7">Sessions</th>
+                </tr>
+                <tr>
+                    <th></th>
+                    <th>Monday</th>
+                    <th>Tuesday</th>
+                    <th>Wednesday</th>
+                    <th>Thursday</th>
+                    <th>Friday</th>
+                    <th>Saturday</th>
+                    <th>Sunday</th>
+                </tr>
+                <tr>
+                    <th>I</th>
+                    <td>Mathematics</td>
+                    <td>English</td>
+                    <td>Science</td>
+                    <td>Social Studies</td>
+                    <td>Urdu</td>
+                    <th rowspan="8">OFF</th>
+                    <th rowspan="8">OFF</th>
+                </tr>
+                <tr>
+                    <th>II</th>
+                    <td>English</td>
+                    <td>Mathematics</td>
+                    <td>Urdu</td>
+                    <td>Science</td>
+                    <td>Social Studies</td>
+                </tr>
+                <tr>
+                    <th>III</th>
+                    <td>Science</td>
+                    <td>Social Studies</td>
+                    <td>Mathematics</td>
+                    <td>English</td>
+                    <td>Computer Science</td>
+                </tr>
+                <tr>
+                    <th>IV</th>
+                    <td>Social Studies</td>
+                    <td>Urdu</td>
+                    <td>English</td>
+                    <td>Mathematics</td>
+                    <td>Science</td>
+                </tr>
+                <tr>
+                    <th>V</th>
+                    <td>Urdu</td>
+                    <td>Science</td>
+                    <td>Social Studies</td>
+                    <td>Computer Science</td>
+                    <td>English</td>
+                </tr>
+                <tr>
+                    <th>VI</th>
+                    <td>Computer Science</td>
+                    <td>Computer Science</td>
+                    <td>Physical Education</td>
+                    <td>Urdu</td>
+                    <th rowspan="3">OFF</th>
+                </tr>
+                <tr>
+                    <th>VII</th>
+                    <td>Physical Education</td>
+                    <td>Art</td>
+                    <td>Computer Science</td>
+                    <td>Social Studies</td>
+                </tr>
+                <tr>
+                    <th>VIII</th>
+                    <td>Library</td>
+                    <td>Music</td>
+                    <td>Art</td>
+                    <td>Physical Education</td>
+                </tr>
+            </table>
+        </section>
+    
+    <script>
+        // Simple mobile menu toggle
+        function toggleMenu() {
+            const navList = document.querySelector('nav ul');
+            if (navList) {
+                navList.classList.toggle('active');
+            }
+        }
+        
+        // Close menu when clicking on links
+        function closeMenu() {
+            const navList = document.querySelector('nav ul');
+            if (navList) {
+                navList.classList.remove('active');
+            }
+        }
+        
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuButton = document.querySelector('nav button');
+            const navLinks = document.querySelectorAll('nav ul li a');
+            
+            if (menuButton) {
+                menuButton.addEventListener('click', toggleMenu);
+            }
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', closeMenu);
+            });
+        });
+    </script>
+</body>
+</html>

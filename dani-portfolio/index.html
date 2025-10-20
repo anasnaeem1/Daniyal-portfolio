@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniyal portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     
+     <nav>
+            <a href="/">Daniyal's portfolio</a>
+            <!-- <ul>
+                <li><a  href="/">Home</a></li>
+                <li><a href="./forms.html">Forms</a> </li>
+                <li><a href="./table.html">Time Table</a></li>
+                <li><a href="./blogs.html">Blog</a></li>
+            </ul>
+            <button onclick="toggleMenu()" >menu</button> -->
+        </nav>
+
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm Daniyal</h1>
+                <p class="hero-subtitle">BSSE Student at Karachi University</p>
+                <p class="hero-description">Welcome to my portfolio showcasing my HTML & CSS projects</p>
+                <div class="hero-buttons">
+                    <a href="./forms.html" class="btn btn-secondary">View Forms</a>
+                    <a href="./table.html" class="btn btn-secondary">Time Table</a>
+                    <a href="./blogs.html" class="btn btn-secondary">Blog Posts</a>
+                </div>
+            </div>
+        </section>
+
+    
+    <script>
+        // Simple mobile menu toggle
+        function toggleMenu() {
+            const navList = document.querySelector('nav ul');
+            if (navList) {
+                navList.classList.toggle('active');
+            }
+        }
+        
+        // Close menu when clicking on links
+        function closeMenu() {
+            const navList = document.querySelector('nav ul');
+            if (navList) {
+                navList.classList.remove('active');
+            }
+        }
+        
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuButton = document.querySelector('nav button');
+            const navLinks = document.querySelectorAll('nav ul li a');
+            
+            if (menuButton) {
+                menuButton.addEventListener('click', toggleMenu);
+            }
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', closeMenu);
+            });
+        });
+    </script>
+</body>
+</html>
